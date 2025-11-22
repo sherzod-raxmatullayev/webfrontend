@@ -1,0 +1,105 @@
+.product {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    &__container {
+        margin-top: 96px;
+        width: 80%;
+        display: flex;
+        flex-direction: column;
+        gap: 17px;
+        align-items: center;
+    }
+
+    &__wrap {
+        display: flex;
+        flex-direction: row;
+        gap: 9px;
+    }
+
+    &__title {
+        font-family: Roboto;
+        font-weight: 500;
+        font-size: 32px;
+        line-height: 134%;
+        letter-spacing: 0%;
+        text-align: center;
+        color: rgba(31, 46, 53, 1);
+    }
+
+    &__imgs {
+        width: 100px;
+        height: 100px;
+    }
+
+    &__boxs {
+        width: calc(33% - 5px);
+        height: 360px;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    &__name {
+        font-family: Roboto;
+        font-weight: 500;
+        font-size: 28px;
+        line-height: 134%;
+        letter-spacing: 0%;
+        color: rgba(238, 66, 72, 1);
+    }
+
+    &__subtitle {
+        min-height: 108px;
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 150%;
+        letter-spacing: 0%;
+        color: rgba(48, 68, 78, 1);
+    }
+
+    &__button {
+        width: 119px;
+        height: 42px;
+        opacity: 1;
+        border-radius: 4px;
+        gap: 10px;
+        background: rgba(238, 66, 72, 1);
+        box-shadow: 1px 1px 2px 0px rgba(0, 0, 0, 0.25);
+        border: 2px solid rgba(238, 66, 72, 1);
+
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 145%;
+        letter-spacing: 0%;
+        color: white;
+
+        &:hover {
+            background-color: white;
+            color: black;
+        }
+
+    }
+
+    @include media(982px) {
+        &__wrap {
+            flex-direction: column;
+            justify-content: center;
+            align-items:center;
+            gap: 0px;
+        }
+
+        &__boxs {
+            width: 359px;
+            height: 400px;
+            justify-content: center;
+            align-items:center;
+            text-align:center;
+        }
+    }
+}

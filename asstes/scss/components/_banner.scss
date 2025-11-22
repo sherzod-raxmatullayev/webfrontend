@@ -1,0 +1,129 @@
+
+.banner .container {
+    display: flex;
+    flex-direction: row;
+    width: 80%;
+}
+
+.banner {
+    margin-top: 51px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    &__left {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 24px;
+    }
+    
+    &__title {
+        font-family: Roboto;
+        font-weight: 700;
+        font-size: 48px;
+        line-height: 134%;
+        letter-spacing: 0%;
+        color: rgba(31, 46, 53, 1);
+    }
+    
+    &__title span {
+        font-family: Roboto;
+        font-weight: 700;
+        font-size: 48px;
+        line-height: 134%;
+        letter-spacing: 0%;
+        color: rgba(238, 66, 72, 1);
+    }
+    
+    @include media(600px) {
+        &__title {
+        font-family: Roboto;
+        font-weight: 700;
+        font-size: 34px;
+        line-height: 134%;
+        letter-spacing: 0%;
+        color: rgba(31, 46, 53, 1);
+    }
+    
+    &__title span {
+        font-family: Roboto;
+        font-weight: 700;
+        font-size: 34px;
+        line-height: 134%;
+        letter-spacing: 0%;
+        color: rgba(238, 66, 72, 1);
+    }
+    &__right img {
+        width: 349px;
+        height: 236px;
+    }
+    &__right {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items:center;
+    }
+    }
+
+
+    &__subtitle {
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 20px;
+        line-height: 145%;
+        letter-spacing: 0%;
+        color: rgba(48, 68, 78, 1);
+    }
+    
+    &__button {
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        justify-content: flex-start;
+    }
+
+    &__button button {
+        box-shadow: 1px 2px 4px 0px rgba(0, 0, 0, 0.25);
+        background-color: rgba(238, 66, 72, 1);
+        width: 161px;
+        height: 53px;
+        opacity: 1;
+        border-radius: 4px;
+        gap: 10px;
+        border: 2px solid rgba(238, 66, 72, 1);
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 20px;
+        line-height: 145%;
+        letter-spacing: 0%;
+        color: white;
+
+        &:hover {
+            background-color: white;
+            color:black;
+        }
+    }
+    
+    
+}
+
+
+@include media(1100px) {
+        .banner .container {
+            flex-direction: column-reverse;
+            gap: 50px;
+        }
+    }
+@include media(600px) {
+        .banner__title {
+            text-align: center;
+        }
+        .banner__button {
+            justify-content: center;
+        }
+        
+    }

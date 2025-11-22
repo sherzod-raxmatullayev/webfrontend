@@ -1,0 +1,523 @@
+@import url(https://fonts.googleapis.com/css?family=Roboto:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+.wrapper {
+  width: 100%;
+}
+
+a {
+  color: initial;
+  text-decoration: initial;
+}
+
+header .container {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+
+.header {
+  width: 100%;
+  height: 100px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+.header__navbar {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 50px;
+}
+.header__navbar-items {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: rgba(31, 46, 53, 0.8);
+}
+@media screen and (max-width: 890px) {
+  .header__navbar {
+    gap: 30px;
+  }
+}
+@media screen and (max-width: 730px) {
+  .header__navbar-items {
+    display: none;
+  }
+}
+.header__menu {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+}
+.header__menu-med {
+  display: none;
+}
+@media screen and (max-width: 890px) {
+  .header__menu-med {
+    display: block;
+  }
+  .header__menu-items {
+    display: none;
+  }
+}
+
+.banner .container {
+  display: flex;
+  flex-direction: row;
+  width: 80%;
+}
+
+.banner {
+  margin-top: 51px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.banner__left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+}
+.banner__title {
+  font-family: Roboto;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 134%;
+  letter-spacing: 0%;
+  color: rgb(31, 46, 53);
+}
+.banner__title span {
+  font-family: Roboto;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 134%;
+  letter-spacing: 0%;
+  color: rgb(238, 66, 72);
+}
+@media screen and (max-width: 600px) {
+  .banner__title {
+    font-family: Roboto;
+    font-weight: 700;
+    font-size: 34px;
+    line-height: 134%;
+    letter-spacing: 0%;
+    color: rgb(31, 46, 53);
+  }
+  .banner__title span {
+    font-family: Roboto;
+    font-weight: 700;
+    font-size: 34px;
+    line-height: 134%;
+    letter-spacing: 0%;
+    color: rgb(238, 66, 72);
+  }
+  .banner__right img {
+    width: 349px;
+    height: 236px;
+  }
+  .banner__right {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+}
+.banner__subtitle {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 145%;
+  letter-spacing: 0%;
+  color: rgb(48, 68, 78);
+}
+.banner__button {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+}
+.banner__button button {
+  box-shadow: 1px 2px 4px 0px rgba(0, 0, 0, 0.25);
+  background-color: rgb(238, 66, 72);
+  width: 161px;
+  height: 53px;
+  opacity: 1;
+  border-radius: 4px;
+  gap: 10px;
+  border: 2px solid rgb(238, 66, 72);
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 145%;
+  letter-spacing: 0%;
+  color: white;
+}
+.banner__button button:hover {
+  background-color: white;
+  color: black;
+}
+
+@media screen and (max-width: 1100px) {
+  .banner .container {
+    flex-direction: column-reverse;
+    gap: 50px;
+  }
+}
+@media screen and (max-width: 600px) {
+  .banner__title {
+    text-align: center;
+  }
+  .banner__button {
+    justify-content: center;
+  }
+}
+.mini-banner {
+  background-color: rgb(246, 246, 246);
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  margin-top: 100px;
+}
+.mini-banner__container {
+  display: flex;
+  flex-direction: row;
+  width: 80%;
+  gap: 82px;
+}
+.mini-banner__right {
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+.mini-banner__left {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.mini-banner__title {
+  font-family: Roboto;
+  font-weight: 500;
+  font-size: 32px;
+  line-height: 134%;
+  letter-spacing: 0%;
+  color: rgb(31, 46, 53);
+}
+.mini-banner__title span {
+  font-family: Roboto;
+  font-weight: 500;
+  font-size: 32px;
+  line-height: 134%;
+  letter-spacing: 0%;
+  color: rgb(238, 66, 72);
+}
+.mini-banner__subtitle {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 150%;
+  letter-spacing: 0%;
+  color: rgb(48, 68, 78);
+}
+@media screen and (max-width: 1000px) {
+  .mini-banner__container {
+    flex-direction: column;
+  }
+  .mini-banner__title {
+    text-align: center;
+  }
+  .mini-banner__left img {
+    width: 349px;
+    height: 340px;
+  }
+}
+
+.product {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.product__container {
+  margin-top: 96px;
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+  align-items: center;
+}
+.product__wrap {
+  display: flex;
+  flex-direction: row;
+  gap: 9px;
+}
+.product__title {
+  font-family: Roboto;
+  font-weight: 500;
+  font-size: 32px;
+  line-height: 134%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: rgb(31, 46, 53);
+}
+.product__imgs {
+  width: 100px;
+  height: 100px;
+}
+.product__boxs {
+  width: calc(33% - 5px);
+  height: 360px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.product__name {
+  font-family: Roboto;
+  font-weight: 500;
+  font-size: 28px;
+  line-height: 134%;
+  letter-spacing: 0%;
+  color: rgb(238, 66, 72);
+}
+.product__subtitle {
+  min-height: 108px;
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 150%;
+  letter-spacing: 0%;
+  color: rgb(48, 68, 78);
+}
+.product__button {
+  width: 119px;
+  height: 42px;
+  opacity: 1;
+  border-radius: 4px;
+  gap: 10px;
+  background: rgb(238, 66, 72);
+  box-shadow: 1px 1px 2px 0px rgba(0, 0, 0, 0.25);
+  border: 2px solid rgb(238, 66, 72);
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 145%;
+  letter-spacing: 0%;
+  color: white;
+}
+.product__button:hover {
+  background-color: white;
+  color: black;
+}
+@media screen and (max-width: 982px) {
+  .product__wrap {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0px;
+  }
+  .product__boxs {
+    width: 359px;
+    height: 400px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+}
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 5px;
+  margin-top: 87px;
+}
+.footer__top {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+.footer__container {
+  width: 80%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.footer__bottom {
+  width: 100%;
+  height: 64px;
+  background-color: rgb(238, 66, 72);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+.footer__title {
+  font-family: Roboto;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: rgb(38, 50, 56);
+}
+.footer__suptitle {
+  font-family: Roboto;
+  font-weight: 300;
+  font-size: 18px;
+  line-height: 149%;
+  letter-spacing: 0%;
+  color: rgb(38, 50, 56);
+}
+.footer__logo {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.footer__logo img {
+  width: 119px;
+  height: 56px;
+  opacity: 1;
+}
+.footer__contact {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+@media screen and (max-width: 890px) {
+  .footer__container {
+    flex-direction: column;
+    gap: 32px;
+    justify-content: flex-start;
+  }
+  .footer__logotips {
+    width: 354px;
+    height: 87px;
+    margin-bottom: 10px;
+    align-items: flex-start;
+  }
+}
+
+.title-banner {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 378px;
+}
+.title-banner__container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.title-banner__title {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 48px;
+  line-height: 134%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: rgb(38, 50, 56);
+  max-width: 545px;
+}
+.title-banner__title span {
+  font-family: Roboto;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 134%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: rgb(238, 66, 72);
+}
+@media screen and (max-width: 430px) {
+  .title-banner__title {
+    font-size: 36px;
+  }
+  .title-banner__title span {
+    font-size: 36px;
+  }
+}
+
+.server {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 30px;
+}
+.server__container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  width: 80%;
+  gap: 63px;
+}
+.server__left {
+  max-width: 525px;
+  display: flex;
+  flex-direction: column;
+  gap: 34px;
+}
+.server__title {
+  font-family: Roboto;
+  font-weight: 500;
+  font-size: 32px;
+  line-height: 134%;
+  letter-spacing: 0%;
+  color: rgb(31, 46, 53);
+  position: relative;
+}
+.server__title::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 10%;
+  height: 6px;
+  background-color: red;
+}
+.server__subtitle {
+  font-family: Roboto;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 150%;
+  letter-spacing: 0%;
+  color: rgb(48, 68, 78);
+}
+@media screen and (max-width: 1000px) {
+  .server__container {
+    flex-direction: column-reverse;
+  }
+  .server__right img {
+    width: 373px;
+    height: 374px;
+  }
+}/*# sourceMappingURL=main.css.map */

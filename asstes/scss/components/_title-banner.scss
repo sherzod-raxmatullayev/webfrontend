@@ -1,0 +1,47 @@
+.title-banner {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 378px;
+
+    &__container {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    &__title {
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 48px;
+        line-height: 134%;
+        letter-spacing: 0%;
+        text-align: center;
+        color: rgba(38, 50, 56, 1);
+        max-width: 545px;
+    }
+
+    &__title span {
+        font-family: Roboto;
+        font-weight: 700;
+        font-size: 48px;
+        line-height: 134%;
+        letter-spacing: 0%;
+        text-align: center;
+        color: rgba(238, 66, 72, 1);
+
+    }
+
+    @include media(430px) {
+        &__title {
+            font-size: 36px;
+        }
+
+        &__title span {
+            font-size: 36px;
+        }
+    }
+}
